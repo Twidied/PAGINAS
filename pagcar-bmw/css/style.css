@@ -1,0 +1,409 @@
+:root {
+    --background-izq: #000000;
+    --color-text-log: #FFFFFF;
+    --color-h: #FFFFFF;
+    --color: #4E4E4E;
+}
+
+body {
+    font-family: "Open Sans", sans-serif;
+    margin: 0;
+    overflow-x: hidden;
+    background-color: #0b0b0b;
+    z-index: 14;
+}
+.menuizq {
+    width: 200px;
+    height: 100vh;
+    background-color: var(--background-izq);
+    box-shadow: 5px 0 15px rgb(255, 0, 0);
+    overflow: hidden;
+}
+.logomain img {
+    width: 40px;
+    height: auto;
+    margin-top: 25px;
+    margin-left: 25px;
+}
+.h1 {
+    color: var(--color-text-log);
+    position: relative;
+    top: -58px;
+    left: 75px;
+    font-size: 24px;
+}
+.dashboard,
+.assets,
+.booking,
+.sellcars,
+.services,
+.settings,
+.logout {
+    font-size: 14px;
+    padding-left: 25px;
+    margin-bottom: 17px;
+}
+.dashboard img,
+.assets img,
+.booking img,
+.sellcars img,
+.services img,
+.settings img,
+.logout img {
+    margin-right: 10px;
+    margin-bottom: -5px;
+}
+.dashboard a,
+.assets a,
+.booking a,
+.sellcars a,
+.services a,
+.settings a,
+.logout a {
+    text-decoration: none;
+    color: white;
+}
+.settings,
+.logout {
+    position: absolute;
+    bottom: 60px;
+    left: 0;
+    width: 100%;
+    padding-left: 25px;
+    margin-bottom: 0;
+}
+.logout {
+    bottom: 20px;
+}
+
+.title h1 {
+    color: var(--color-h);
+    position: fixed;
+    font-size: 30px;
+    top: 30px;
+    left: 400px;
+}
+.title {
+    color: var(--color);
+    font-size: 9px;
+    position: fixed;
+    left: 400px;
+    z-index: 10;
+}
+.title img {
+    box-shadow: 0px 0 5px rgb(132, 132, 132);
+    height: 285px;
+    width: 400px;
+    margin-top: 10px;
+}
+.logdiner {
+    position: absolute;
+    position: fixed;
+    font-size: 30px;
+    top: 38px;
+    left: 856px;
+
+}
+.logdiner p {
+    position: absolute;
+    color: var(--color);
+    top: -25px;
+    left: 330px;
+    font-size: 30px;
+}
+
+.cuadro1 {
+    width: 436px;
+    height: 125px;
+    background-color: #bcbcbc;
+    border-radius: 16px;
+    position: fixed;
+    top: 100px;
+    left: 857px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 2;
+}
+
+.men img {
+    width: 40px;
+    position: absolute;
+    top: 20px;
+    left: 23px;
+}
+.men h1 {
+    position: absolute;
+    top: 5px;
+    left: 80px;
+    font-size: 20px;
+}
+.men p {
+    position: absolute;
+    color: var(--color);
+    top:30px;
+    left: 80px;
+    font-size: 13px;
+}
+.uno img {
+    position: absolute;
+    top: 75px;
+    left: 40px;
+    font-size: 13px;
+}
+.uno p {
+    position: absolute;
+    top: 61px;
+    left: 80px;
+    font-size: 13px;
+}
+
+.dos img {
+    position: absolute;
+    top: 100px;
+    left: 40px;
+    font-size: 13px;
+}
+.dos p {
+    position: absolute;
+    top: 87px;
+    left: 81px;
+    font-size: 13px;
+}
+.visit a {
+    color: var(--color);
+    position: absolute;
+    top: 100px;
+    left: 338px;
+    font-size: 11px;
+    text-decoration: none;
+}
+
+.cuadro2 {
+    box-shadow: 0px 0 15px rgb(174, 174, 174);
+    width: 440px;
+    height: 189px;
+    background-color: #141414;
+    border-radius: 16px;
+    position: fixed;
+    top: 98px;
+    left: 855px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1;
+}
+
+.contact h1 {
+    color: var(--color-h);
+    position: absolute;
+    top: 130px;
+    left: 42px;
+    font-size: 13px;
+}
+.contact img {
+    color: #0b0b0b;
+    position: absolute;
+    top: 140px;
+    left: 120px;
+    height: 16px;
+    width: auto;
+}
+.contact p {
+    color: var(--color);
+    position: absolute;
+    top: 131px;
+    left: 153px;
+    font-size: 11px;   
+}
+.mail img {
+    color: #0b0b0b;
+    position: absolute;
+    top: 165px;
+    left: 120px;
+    height: 18px;
+    width: auto;
+}
+.mail p {
+    color: var(--color);
+    position: absolute;
+    top: 155px;
+    left: 153px;
+    font-size: 11px;
+}
+.message a {
+    color: var(--color);
+    position: absolute;
+    top: 165px;
+    left: 320px;
+    font-size: 11px;
+    text-decoration: none;
+}
+
+.price img {
+    position: absolute;
+    top: 307px;
+    left: 860px;
+    height: 18px;
+    width: auto;
+}
+.price p {
+    color: var(--color);
+    position: absolute;
+    top: 296px;
+    left: 885px;
+    font-size: 13px;
+}
+.make img {
+    position: absolute;
+    top: 333px;
+    left: 860px;
+    height: 18px;
+    width: auto;
+}
+.make p {
+    color: var(--color);
+    position: absolute;
+    top: 322px;
+    left: 885px;
+    font-size: 13px;
+}
+.model img {
+    position: absolute;
+    top: 360px;
+    left: 860px;
+    height: 18px;
+    width: auto;
+}
+.model p {
+    color: var(--color);
+    position: absolute;
+    top: 349px;
+    left: 885px;
+    font-size: 13px;
+}
+.bodytype img {
+    position: absolute;
+    top: 386px;
+    left: 859px;
+    height: 15px;
+    width: auto;
+}
+.bodytype p {
+    color: var(--color);
+    position: absolute;
+    top:  375px;
+    left: 885px;
+    font-size: 12px;
+}
+.registration img {
+    position: absolute;
+    top: 307px;
+    left: 1100px;
+    height: 18px;
+    width: auto;
+}
+.registration p {
+    color: var(--color);
+    position: absolute;
+    top: 296px;
+    left: 1128px;
+    font-size: 13px;
+}
+.fueltype img {
+    position: absolute;
+    top: 333px;
+    left: 1101px;
+    height: 18px;
+    width: auto;
+}
+.fueltype p {
+    color: var(--color);
+    position: absolute;
+    top: 322px;
+    left: 1128px;
+    font-size: 13px;
+}
+.mileage img {
+    position: absolute;
+    top: 359px;
+    left: 1097px;
+    font-size: 13px;
+}
+.mileage p {
+    color: var(--color);
+    position: absolute;
+    top: 349px;
+    left: 1128px;
+    font-size: 13px;
+}
+.transmission img {
+    position: absolute;
+    top: 386px;
+    left: 1101px;
+    height: 15px;
+    width: auto;
+}
+.transmission p {
+    color: var(--color);
+    position: absolute;
+    top:  375px;
+    left: 1127px;
+    font-size: 12px;
+}
+
+.imagescar1 img {
+    position: absolute;
+    position: fixed;
+    margin-bottom: 100px;
+    left: 340px;
+    margin-top: -196px;
+    width: 180px;
+    height: auto;
+    gap: 20px;
+    border-radius: 15px;
+}
+.imagescar2 img {
+    position: absolute;
+    position: fixed;
+    margin-bottom: 100px;
+    left: 520px;
+    margin-top: -110px;
+    width: 180px;
+    height: auto;
+    gap: 20px;
+    border-radius: 15px;
+}
+.imagescar3 img {
+    position: absolute;
+    position: fixed;
+    margin-bottom: 100px;
+    left: 700px;
+    margin-top: -196px;
+    width: 180px;
+    height: auto;
+    gap: 20px;
+    border-radius: 15px;
+}
+.imagescar4 img {
+    position: absolute;
+    position: fixed;
+    margin-bottom: 100px;
+    left: 880px;
+    margin-top: -100px;
+    width: 180px;
+    height: auto;
+    gap: 20px;
+    border-radius: 15px;
+}
+.imagescar5 img {
+    position: absolute;
+    position: fixed;
+    margin-bottom: 100px;
+    left: 1060px;
+    margin-top: -196px;
+    width: 180px;
+    height: auto;
+    gap: 20px;
+    border-radius: 15px;
+}
